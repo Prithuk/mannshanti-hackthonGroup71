@@ -7,6 +7,7 @@ import lombok.Data;
 import lombok.NoArgsConstructor;
 
 import java.time.LocalDateTime;
+import java.util.List;
 
 @Data
 @Builder
@@ -15,10 +16,16 @@ import java.time.LocalDateTime;
 public class TimeCapsuleDto {
     private Long id;
     private Emotion emotionAtCapture;
-    private String message;
-    private String mediaType;
-    private String mediaData;
+    private List<String> secondaryMoods;
+    private String userNote;
+    private String title;
+    private String transcript;
+    private String aiInsight;
+    private String wisdomQuote;
+    private String wisdomSource;
+    private String videoFilePath;
+    private Integer durationSeconds;
     private LocalDateTime createdAt;
     private Integer timesResurfaced;
-    private String timeAgo; // "3 days ago", "2 weeks ago"
+    private String timeAgo;
 }
